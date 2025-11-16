@@ -18,7 +18,7 @@ html, body {
 }
 button{
     padding: 33px 40px;
-    background-color: crimson;
+    background-color: rgb(1, 164, 61);
     border: none;
     border-radius: 5px;
     font-weight: 600;
